@@ -1,19 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web.Http;
-
+// WebApiConfig is no longer used in ASP.NET Core.
+// Web API routing is unified with MVC in ASP.NET Core.
+// Configuration happens in Program.cs.
 namespace AdventureWorks
 {
     public static class WebApiConfig
     {
-        public static void Register(HttpConfiguration config)
-        {
-            config.Routes.MapHttpRoute(
-                name: "DefaultApi",
-                routeTemplate: "api/{controller}/{id}",
-                defaults: new { id = RouteParameter.Optional }
-            );
-        }
+        // No-op: kept for reference only. API routing happens in Program.cs.
     }
 }

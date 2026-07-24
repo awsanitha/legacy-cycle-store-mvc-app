@@ -1,18 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web;
-using System.Web.Mvc;
-using System.Web.UI;
+using Microsoft.AspNetCore.Mvc;
 
-
+/// <summary>
+/// URL helper extensions for web resources.
+/// </summary>
 public static class UrlExtensions
 {
-    //URL Helper to return webresource.axd link to embedded resources in an assembly
-    public static string WebResource(this UrlHelper urlHelper, Type type, string resourcePath)
+    /// <summary>
+    /// Returns a URL-based path for embedded resources.
+    /// Note: WebResource.axd is not available in ASP.NET Core.
+    /// Use static files served from wwwroot instead.
+    /// </summary>
+    public static string WebResource(this IUrlHelper urlHelper, Type type, string resourcePath)
     {
-        //Create page in order to use ClientScript. Razor Views do no have access to Page otherwise this could be done in the View itself. 
-        var page = new Page();
-        return page.ClientScript.GetWebResourceUrl(type, resourcePath);
+        // WebResource.axd is not available in ASP.NET Core.
+        // This stub preserves the method signature for compatibility.
+        // Embedded resources should be served as static files from wwwroot.
+        return $"/{resourcePath.Replace('.', '/').TrimStart('/')}";
     }
 }

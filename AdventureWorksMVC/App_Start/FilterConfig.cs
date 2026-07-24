@@ -1,13 +1,10 @@
-﻿using System.Web;
-using System.Web.Mvc;
-
+// FilterConfig is no longer used in ASP.NET Core.
+// Global filters are configured in Program.cs via builder.Services.AddControllersWithViews()
+// and middleware pipeline configuration.
 namespace AdventureWorks
 {
     public class FilterConfig
     {
-        public static void RegisterGlobalFilters(GlobalFilterCollection filters)
-        {
-            filters.Add(new HandleErrorAttribute());
-        }
+        // No-op: kept for reference only. Filter registration happens in Program.cs.
     }
 }
