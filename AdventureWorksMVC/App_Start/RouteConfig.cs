@@ -1,23 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web;
-using System.Web.Mvc;
-using System.Web.Routing;
-
+// RouteConfig is no longer used in ASP.NET Core.
+// Routing is configured in Program.cs via app.MapControllerRoute().
 namespace AdventureWorks
 {
     public class RouteConfig
     {
-        public static void RegisterRoutes(RouteCollection routes)
-        {
-            routes.IgnoreRoute("{resource}.axd/{*pathInfo}");
-
-            routes.MapRoute(
-                name: "Default",
-                url: "{controller}/{action}/{id}",
-                defaults: new { controller = "Home", action = "Default", id = UrlParameter.Optional }
-            );
-        }
+        // No-op: kept for reference only. Route registration happens in Program.cs.
     }
 }
